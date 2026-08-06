@@ -1,0 +1,13 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+
+CLAUDE.md
+.claude/
+
+logs/
+directions/
+*.npy
+*.npz
+*.safetensors
